@@ -2,7 +2,7 @@
 
 Hi, I'm Syed Auliya Mohiddin 👋
 
-🎓 Bachelor of Science in Computer Science | Class of 2026
+🎓 Bachelor of Science in Computer Science 2023-2026 |
 
 📊 Aspiring Data Analyst with skills in SQL (PostgreSQL), Python (Pandas, NumPy), Power BI, DAX, Excel, and Power Query.
 
