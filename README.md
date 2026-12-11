@@ -1,19 +1,23 @@
-## About Me
-
 Hi, I'm Syed Auliya Mohiddin 👋
+Aspiring Data Analyst | SQL • Power BI • Excel • Python
 
-🎓 Bachelor of Science in Computer Science 2023-2026 |
+I turn raw data into answers a business can act on.
+🙋 About Me
 
-📊 Aspiring Data Analyst with skills in SQL (PostgreSQL), Python (Pandas, NumPy), Power BI, DAX, Excel, and Power Query.
+I'm a Computer Science graduate (2023–2026) who enjoys finding the story behind the numbers. Why do customers leave? Which products and partners drive revenue? What should a team do nex
 
-🔍 Passionate about transforming raw data into meaningful insights through data cleaning, analysis, visualization, and dashboard development.
+🛠️ Skills
+Analysis: Data cleaning, EDA, KPI reporting, data modeling
+Visualization: Power BI, Excel dashboards, Matplotlib
+Querying and coding: SQL (PostgreSQL), Python (Pandas, NumPy)
+🚀 Currently
 
-📈Built interactive Power BI dashboards and analytics projects involving EDA, KPI reporting, and business insights.
+Strengthening my advanced SQL, DAX and Python through real-world projects.
 
-🚀 Currently focused on strengthening my skills in advanced SQL, DAX, Python, and real-world analytics projects to start my career as a Data Analyst.
+🤝 Let's Connect
 
-💡 Interested in Data Analytics, Business Intelligence, Data Visualization, and Decision-Making through Data.
+I'm open to Data Analyst, BI Analyst and internship opportunities.
 
-📫 Connect with me:
-- LinkedIn: https://www.linkedin.com/in/syed-auliya
-- Email: syedauliya9177@gmail.com
+💼 LinkedIn • 📫 syedauliya9177@gmail.com
+
+⭐ If a project interests you, feel free to explore it and share your feedback.
