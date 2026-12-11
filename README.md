@@ -2,9 +2,9 @@ Hi, I'm Syed Auliya Mohiddin 👋
 Aspiring Data Analyst | SQL • Power BI • Excel • Python
 
 I turn raw data into answers a business can act on.
-🙋 About Me
 
-I'm a Computer Science graduate (2023–2026) who enjoys finding the story behind the numbers. Why do customers leave? Which products and partners drive revenue? What should a team do nex
+🙋 About Me
+I'm a Computer Science graduate (2023–2026) who enjoys finding the story behind the numbers. Why do customers leave? Which products and partners drive revenue? What should a team do next
 
 🛠️ Skills
 Analysis: Data cleaning, EDA, KPI reporting, data modeling
